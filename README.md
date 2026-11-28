@@ -1,6 +1,4 @@
-# GIS, Data, and Climate Portfolio
-
-## James Moran
+# James Moran
 
 ### Expertise
 - Geographic Information Systems (GIS)
